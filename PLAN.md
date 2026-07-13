@@ -124,7 +124,7 @@ Critical path: **0 → 2 → 5 → 7 → 8 → 9 → 10 → 14 → 15 → 16**. 
 - [ ] CSP permits only required local assets and explicit AI provider endpoints; external links open via the OS browser.
 - [ ] Electron 31 compatibility is documented against each promised OS before release claims are made.
 
-**Effort:** XL  
+**Effort:** XL
 **Risk:** High
 
 **QA gate:** Type-check/lint; dev and packaged smoke; test blocked Node/arbitrary IPC/navigation/popups; verify initial keyboard/screen-reader use in both locales.
@@ -150,7 +150,7 @@ Critical path: **0 → 2 → 5 → 7 → 8 → 9 → 10 → 14 → 15 → 16**. 
 - [ ] Logical spacing utilities (`ms`, `me`, `ps`, `pe`) are the default component convention.
 - [ ] Radius is limited to 6–8px, borders are 1px, and no glass, neon, animated background, or unapproved gradient is present.
 
-**Effort:** M  
+**Effort:** M
 **Risk:** Low
 
 **QA gate:** Snapshot exact tokens; verify WCAG AA, RTL/LTR at 100–200% zoom, packaged fonts, and no layout shift.
@@ -180,7 +180,7 @@ Critical path: **0 → 2 → 5 → 7 → 8 → 9 → 10 → 14 → 15 → 16**. 
 - [ ] Plaintext keys exist only transiently in main-process memory and are never returned by list/get IPC.
 - [ ] Export/import excludes API keys by default and validates schema/version before replacement.
 
-**Effort:** XL  
+**Effort:** XL
 **Risk:** High
 
 **QA gate:** Test fresh/migrated/corrupt/locked/interrupted databases, failed decryption, secret scans, query validation, and 10,000-record performance.
@@ -207,7 +207,7 @@ Critical path: **0 → 2 → 5 → 7 → 8 → 9 → 10 → 14 → 15 → 16**. 
 - [ ] Variants use `clsx` plus `tailwind-merge`; components avoid hidden color/radius exceptions.
 - [ ] Motion is limited to short fade/slide transitions and respects reduced motion.
 
-**Effort:** L  
+**Effort:** L
 **Risk:** Medium
 
 **QA gate:** Test keyboard/ARIA with axe; visually check both locales, long/loading/error states, 200% zoom; confirm no extra UI framework.
@@ -232,7 +232,7 @@ Critical path: **0 → 2 → 5 → 7 → 8 → 9 → 10 → 14 → 15 → 16**. 
 - [ ] Main content prevents nested-scroll traps and supports empty, loading, and error layouts.
 - [ ] Window minimize/maximize/close requests use narrow IPC commands.
 
-**Effort:** M  
+**Effort:** M
 **Risk:** Medium
 
 **QA gate:** Check platform controls, keyboard, RTL icon/order semantics, minimum-window resizing, and warm transitions under 300ms.
@@ -259,7 +259,7 @@ Critical path: **0 → 2 → 5 → 7 → 8 → 9 → 10 → 14 → 15 → 16**. 
 - [ ] Stream listeners are scoped by operation ID and always unsubscribed on completion, cancellation, or unmount.
 - [ ] Renderer cannot choose arbitrary channel names or filesystem paths.
 
-**Effort:** L  
+**Effort:** L
 **Risk:** High
 
 **QA gate:** Reject malformed/spoofed calls; verify no leak over 100 mount cycles, no stale updates after cancel, and localized errors.
@@ -286,7 +286,7 @@ Critical path: **0 → 2 → 5 → 7 → 8 → 9 → 10 → 14 → 15 → 16**. 
 - [ ] Dates, numbers, token costs, pluralization, and relative times use locale-aware formatters.
 - [ ] No user-facing string remains hard-coded in components.
 
-**Effort:** M  
+**Effort:** M
 **Risk:** Medium
 
 **QA gate:** Verify key parity, long strings, exported routes, navigation, form/modal focus, truncation, and mixed bidi text.
@@ -314,7 +314,7 @@ Critical path: **0 → 2 → 5 → 7 → 8 → 9 → 10 → 14 → 15 → 16**. 
 - [ ] Listings expose provider, model, default status, and timestamps—but never encrypted or plaintext key material.
 - [ ] One default can be selected transactionally; deleting the default produces an explicit next-state choice.
 
-**Effort:** L  
+**Effort:** L
 **Risk:** High
 
 **QA gate:** Mock provider response classes; inspect renderer/log/database for plaintext; test keyboard CRUD and pre-network rejection.
@@ -345,7 +345,7 @@ Critical path: **0 → 2 → 5 → 7 → 8 → 9 → 10 → 14 → 15 → 16**. 
 - [ ] Usage records capture provider/model/input/output tokens and estimated USD cost, including partial failures where available.
 - [ ] The 1-1-1 Rule is structurally validated before a result is marked completed.
 
-**Effort:** XL  
+**Effort:** XL
 **Risk:** High
 
 **QA gate:** Fake providers cover success, malformed/mid-stream failure, cancel, timeout, retry, cache lifecycle, partial resume, monotonic progress, isolation, and redaction.
@@ -372,7 +372,7 @@ Critical path: **0 → 2 → 5 → 7 → 8 → 9 → 10 → 14 → 15 → 16**. 
 - [ ] Five tabs are keyboard-accessible, preserve state, and handle long Arabic/English content.
 - [ ] Starting a new generation creates an intentional proposal version and prevents accidental duplicate jobs.
 
-**Effort:** XL  
+**Effort:** XL
 **Risk:** High
 
 **QA gate:** Test golden path, cancel, restart, error/retry, duplicate submit, input extremes, bidi/copy, streaming responsiveness, accessibility, and RTL.
@@ -399,7 +399,7 @@ Critical path: **0 → 2 → 5 → 7 → 8 → 9 → 10 → 14 → 15 → 16**. 
 - [ ] Mismatched sentence counts or invalid values trigger safe fallback/retry rather than a broken visualization.
 - [ ] Arabic punctuation and sentence segmentation are explicitly tested.
 
-**Effort:** L  
+**Effort:** L
 **Risk:** High
 
 **QA gate:** Test malformed data, bilingual segmentation, contrast/non-color cues, uncertainty copy, and smooth rendering at 200 sentences.
@@ -426,7 +426,7 @@ Critical path: **0 → 2 → 5 → 7 → 8 → 9 → 10 → 14 → 15 → 16**. 
 - [ ] Comparator distinguishes additions/removals accessibly in Arabic and English.
 - [ ] Delete is confirmed, transactional, cascades related records/files safely, and reports partial filesystem failure.
 
-**Effort:** L  
+**Effort:** L
 **Risk:** Medium
 
 **QA gate:** Measure pagination/query speed; test cascade/file cleanup; cover keyboard, RTL, 200% zoom, and large datasets.
@@ -455,7 +455,7 @@ Critical path: **0 → 2 → 5 → 7 → 8 → 9 → 10 → 14 → 15 → 16**. 
 - [ ] Raw/compressed files use sanitized generated names under managed app storage; renderer never supplies arbitrary paths.
 - [ ] Disk-full, permission-denied, device-lost, unsupported codec, and compression failure preserve recoverable user choices.
 
-**Effort:** XL  
+**Effort:** XL
 **Risk:** High
 
 **QA gate:** Test one real device per OS, mocked failures, 10-minute memory/chunking, playback after restart, and packaged COOP/COEP.
@@ -482,7 +482,7 @@ Critical path: **0 → 2 → 5 → 7 → 8 → 9 → 10 → 14 → 15 → 16**. 
 - [ ] Export is versioned, excludes secrets by default, and optionally includes videos only after size confirmation.
 - [ ] Import validates version/schema, previews counts/conflicts, backs up current data, and rolls back atomically on failure.
 
-**Effort:** L  
+**Effort:** L
 **Risk:** High
 
 **QA gate:** Verify export/import round trip, malicious/oversized archive rejection, cost math, and live bilingual preferences.
@@ -509,7 +509,7 @@ Critical path: **0 → 2 → 5 → 7 → 8 → 9 → 10 → 14 → 15 → 16**. 
 - [ ] First proposal reuses the production workspace/pipeline rather than a mock or fork.
 - [ ] Completion is written only after the required steps succeed; onboarding can be reopened from Settings.
 
-**Effort:** L  
+**Effort:** L
 **Risk:** Medium
 
 **QA gate:** Test fresh/resumed/offline/invalid-key/cancel/success flows in both locales, including focus and progress announcements.
@@ -536,7 +536,7 @@ Critical path: **0 → 2 → 5 → 7 → 8 → 9 → 10 → 14 → 15 → 16**. 
 - [ ] Shortcuts never fire while conflicting text-entry/modal contexts are active.
 - [ ] Skeletons preserve layout; Sonner notifications are concise, non-duplicative, and screen-reader announced.
 
-**Effort:** L  
+**Effort:** L
 **Risk:** Medium
 
 **QA gate:** Inject crashes, outage, corrupt cache, read-only/disk-full/update failures; complete axe/keyboard/RTL and memory/listener sweeps.
@@ -565,7 +565,7 @@ Critical path: **0 → 2 → 5 → 7 → 8 → 9 → 10 → 14 → 15 → 16**. 
 - [ ] Signing/notarization secrets exist only in CI; unsigned MVP artifacts are labeled with installation warnings if signing is deferred.
 - [ ] Published OS support statements match verified Electron 31 capabilities.
 
-**Effort:** XL  
+**Effort:** XL
 **Risk:** High
 
 **QA gate:** Test clean/existing-data N→N+1, database/key compatibility, security/license scans, checksums, and artifacts under 250MB where feasible.
